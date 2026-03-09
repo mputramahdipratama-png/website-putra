@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PutraSite</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<nav>
+
+<h2>PutraSite</h2>
+
+<div>
+<a onclick="showPage('home')">Home</a>
+<a onclick="showPage('about')">About</a>
+<a onclick="showPage('project')">Project</a>
+<a onclick="showPage('contact')">Contact</a>
+<a onclick="showPage('login')">Login</a>
+<a onclick="toggleDark()">🌙</a>
+</div>
+
+</nav>
+
+
+<section id="home" class="active">
+
+<h1 class="hero">Halo Saya Muhammad Putra 👋</h1>
+
+<p>Selamat datang di website saya</p>
+
+<button onclick="klikSaya()">Klik Saya</button>
+
+</section>
+
+
+<section id="about">
+
+<h1>Tentang Saya</h1>
+
+<p>Saya sedang belajar programming seperti Python, Web, dan Flutter.</p>
+
+</section>
+
+
+<section id="project">
+
+<h1>Project Saya</h1>
+
+<div class="container">
+
+<div class="card">
+<h3>Website</h3>
+<p>Membuat website menggunakan HTML CSS</p>
+</div>
+
+<div class="card">
+<h3>Python</h3>
+<p>Program otomatis sederhana</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="contact">
+
+<h1>Kontak</h1>
+
+<p>Email : putra@email.com</p>
+
+</section>
+
+
+<section id="login">
+
+<h1>Login</h1>
+
+<div class="loginBox">
+
+<input id="user" placeholder="Username">
+<input id="pass" type="password" placeholder="Password">
+
+<button onclick="login()">Login</button>
+
+</div>
+
+</section>
+
+
+<section id="dashboard">
+
+<h1>Dashboard</h1>
+
+<p>Selamat datang di dashboard</p>
+
+</section>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
